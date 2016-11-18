@@ -11,4 +11,12 @@ Theano doesn't like paths that contain spaces or non-ASCII characters, so keep t
             pacman -S mingw-w64-x86_64-gcc
 3. Add the compiler binary directory to PATH. This in my case is `D:\msys2\mingw64\bin\`
 4. `pip install Theano`
+5. My `.theanorc` is at `C:\Users\Márton\.theanorc` and the contents are:
 
+            [global]
+            base_compiledir = D:\theano\
+
+            [gcc]
+            cxxflags = -D_hypot=hypot
+
+The cxxflags are there to fix an include error with cmath during compilation.
