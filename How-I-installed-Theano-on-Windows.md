@@ -10,8 +10,11 @@ Theano doesn't like paths that contain spaces or non-ASCII characters, so keep t
 
             pacman -S mingw-w64-x86_64-gcc
 3. Add the compiler binary directory to PATH. This in my case is `D:\msys2\mingw64\bin\`
-4. `pip install Theano`
-5. My `.theanorc` is at `C:\Users\Márton\.theanorc` and the contents are:
+4. Install NumPy and SciPy from [Christoph Gohlke](http://www.lfd.uci.edu/~gohlke/pythonlibs).
+   1. Download the appropriate wheels for your Python version and architecture.
+   2. `pip install` with the wheel filename as argument.
+5. `pip install Theano`
+6. My `.theanorc` is at `C:\Users\Márton\.theanorc` and the contents are:
 
             [global]
             base_compiledir = D:\theano\
